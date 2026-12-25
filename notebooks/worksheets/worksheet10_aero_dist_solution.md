@@ -455,7 +455,7 @@ flip it back so that r increases with index
 ```{code-cell} ipython3
 ndist_flip = ndist_mid[::-1]
 dr_flip = dr[::-1]
-Nr_flip=np.cumsum(ndist_flip*dr)
+Nr_flip=np.cumsum(ndist_flip*dr_flip)
 Nr = Nr_flip[::-1]
 plt.plot(Nr);
 ```
