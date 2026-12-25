@@ -408,12 +408,13 @@ the_ds
 ## write the dataset to netcdf
 
 ```{code-cell} ipython3
+# worksheet 8 reads this file, so don't replace it while the book is building.
+# To make a new one, delete the old file first
 if os.path.exists(output_filename):
-    os.remove(output_filename) 
-
-the_ds.to_netcdf(output_filename)
-
-print(f"write netcdf file {str(output_filename.absolute())}")
+    print(f"using existing netcdf file {output_filename}")
+else:
+    the_ds.to_netcdf(output_filename)
+    print(f"write netcdf file {output_filename}")
 ```
 
 ## Plot the result on a tephigram
